@@ -1,4 +1,4 @@
-![logo](cover_g.png)
+![logo](link2.png)
 
 <h1 align="center">Hi 👋, I'm Mobin</h1>
 <h3 align="center">Full-stack developer | Machine Learning enthusiast</h3>
@@ -21,7 +21,7 @@
 
 - 📫 Reach me at: **mobinn11086@gmail.com**
 
-- ⚡ Fun fact: *I love mixing creativity with code — and yes, the Earth is still dusty 🌍✨*
+- ⚡ Fun fact: _I love mixing creativity with code — and yes, the Earth is still dusty 🌍✨_
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -37,7 +37,7 @@
     <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
             alt="html5" width="40" height="40" /> 
-  </a> 
+  </a>
 
   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"
@@ -47,32 +47,32 @@
   <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg"
             alt="bootstrap" width="40" height="40" /> 
-  </a> 
+  </a>
 
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
             alt="javascript" width="40" height="40" /> 
-  </a> 
+  </a>
 
   <a href="https://python.org/" target="_blank" rel="noreferrer"> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg"
             alt="python" width="40" height="40" /> 
-  </a> 
+  </a>
 
   <a href="https://wordpress.org" target="_blank" rel="noreferrer"> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-original.svg"
             alt="wordpress" width="40" height="40" /> 
-  </a> 
+  </a>
 
   <a href="https://php.net/" target="_blank" rel="noreferrer"> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg"
             alt="php" width="40" height="40" /> 
-  </a> 
+  </a>
 
   <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg"
             alt="figma" width="40" height="40" /> 
-  </a> 
+  </a>
 
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
     <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
