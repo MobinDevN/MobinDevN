@@ -1,103 +1,72 @@
-![logo](link2.png)
+![Banner](link2.png)
 
-<h1 align="center">Hi 👋, I'm Mobin</h1>
-<h3 align="center">Full-stack developer | Machine Learning enthusiast</h3>
+<div align="center">
+  <h1>Hi 👋, I'm Mobin Nayebizade</h1>
+  <h3>Web Developer (React & TypeScript) • Machine Learning Enthusiast</h3>
+  <p>🌍 Member of the International Inventors Organization</p>
 
-<img align="right" alt="sheikh python" width="400"
-    src="https://mir-s3-cdn-cf.behance.net/project_modules/hd/06f21a161921919.63cd7887d0a70.gif">
-
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=MobinDevN&label=Profile%20views&color=0e75b6&style=flat"
-        alt="MobinDevN" /> 
-</p>
-
-- 🔭 I’m currently building **my personal website** → [mobinnz.ir](https://mobinnz.ir)
-
-- 🌱 I’m learning **JavaScript & React** to strengthen my front-end skills
-
-- 👨‍💻 Check out all my projects here → [GitHub/MobinDevN](https://github.com/MobinDevN)
-
-- 💬 Ask me about **Front-end, Back-end, Machine Learning basics**
-
-- 📫 Reach me at: **mobinn11086@gmail.com**
-
-- ⚡ Fun fact: _I love mixing creativity with code — and yes, the Earth is still dusty 🌍✨_
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-    <a href="https://instagram.com/mobin.nz4_" target="blank">
-      <img align="center"
-            src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-            alt="mobin.nz4_" height="30" width="40" />
+  <p>
+    <a href="https://mobinnz.ir" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-mobinnz.ir-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
-</p>
+    <a href="mailto:mobinn11086@gmail.com">
+      <img src="https://img.shields.io/badge/Email-mobinn11086@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://www.linkedin.com/in/mobin-nayebizade/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://instagram.com/mobin.nz4_" target="_blank">
+      <img src="https://img.shields.io/badge/Instagram-mobin.nz4__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    </a>
+  </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-    <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
-            alt="html5" width="40" height="40" /> 
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=MobinDevN&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+</div>
 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"
-            alt="css3" width="40" height="40" /> 
-  </a> 
-  
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg"
-            alt="bootstrap" width="40" height="40" /> 
-  </a>
+---
 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-            alt="javascript" width="40" height="40" /> 
-  </a>
+### 👨‍💻 About Me
+- 🚀 Building modern, responsive web applications with **React, TypeScript, Vite, and Tailwind CSS**
+- 🤖 Exploring **Machine Learning & Computer Vision** with **Python, scikit-learn, Flask, and OpenCV**
+- 🌐 Check out my personal portfolio & certifications at **[mobinnz.ir](https://mobinnz.ir)**
+- 💬 Open to collaborating on **Front-end, Full-stack, and AI/ML** projects
 
-  <a href="https://python.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg"
-            alt="python" width="40" height="40" /> 
-  </a>
+---
 
-  <a href="https://wordpress.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-original.svg"
-            alt="wordpress" width="40" height="40" /> 
-  </a>
+### 🛠️ Tech Stack
 
-  <a href="https://php.net/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg"
-            alt="php" width="40" height="40" /> 
-  </a>
-
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg"
-            alt="figma" width="40" height="40" /> 
-  </a>
-
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
-            alt="git" width="40" height="40" /> 
-  </a>
-
-  <a href="https://tailwind.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg"
-            alt="git" width="40" height="40" /> 
-  </a>
-</p>
-
+**Frontend & UI**
 <p>
-  <img align="left"
-        src="https://github-readme-stats.vercel.app/api/top-langs?username=MobinDevN&show_icons=true&locale=en&layout=compact"
-        alt="MobinDevN" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,bootstrap,figma" alt="Frontend Skills" />
 </p>
 
+**Backend, ML & Tools**
 <p>
-  &nbsp;<img align="center"
-        src="https://github-readme-stats.vercel.app/api?username=MobinDevN&show_icons=true&locale=en"
-        alt="MobinDevN" />
+  <img src="https://skillicons.dev/icons?i=python,flask,sklearn,opencv,php,wordpress,git,github,vscode" alt="Backend & ML Skills" />
 </p>
 
-<p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=MobinDevN&"
-        alt="MobinDevN" />
-</p>
+---
+
+### ⭐ Featured Projects
+
+| Project | Description | Tech Stack | Live |
+| :--- | :--- | :--- | :--- |
+| **[mobinnz-portfolio](https://github.com/MobinDevN/mobinnz-portfolio)** | Personal portfolio showcasing projects, experience & certifications | React, Vite, Tailwind CSS | [mobinnz.ir](https://www.mobinnz.ir) |
+| **[moviehub](https://github.com/MobinDevN/moviehub)** | Movie discovery app with real-time search, cast & trailers | React, Tailwind, TMDB API | [Live Demo](https://moviehubtm.netlify.app/) |
+| **[secure-password-manager](https://github.com/MobinDevN/secure-password-manager)** | Client-side encrypted vault using Web Crypto API (AES-GCM) | JS, Tailwind, Web Crypto | [pm.mobinnz.ir](https://pm.mobinnz.ir/) |
+| **[iranian-bank-detect-name](https://github.com/MobinDevN/iranian-bank-detect-name)** | Iranian bank card detector with real-time validation UI | React, Vite, Zod | — |
+| **[diabetes-diagnosis](https://github.com/MobinDevN/diabetes-diagnosis)** | AI-powered diabetes prediction web system | Python, scikit-learn, Bootstrap | — |
+| **[loan-approval-system](https://github.com/MobinDevN/loan-approval-system)** | Loan approval prediction with Logistic Regression & Persian UI | Python, scikit-learn, Flask | — |
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MobinDevN&show_icons=true&theme=tokyonight&hide_border=true" alt="MobinDevN GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MobinDevN&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MobinDevN&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
